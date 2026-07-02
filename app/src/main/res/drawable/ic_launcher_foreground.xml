@@ -1,0 +1,15 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Sophisticated, rounded medical cross in solid white -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M44,24 h20 c2,0 4,2 4,4 v16 h16 c2,0 4,2 4,4 v20 c0,2 -2,4 -4,4 h-16 v16 c0,2 -2,4 -4,4 h-20 c-2,0 -4,-2 -4,-4 v-16 h-16 c-2,0 -4,-2 -4,-4 v-20 c0,-2 2,-4 4,-4 h16 v-16 c0,-2 2,-4 4,-4 Z" />
+    
+    <!-- Stylized healing leaf in vibrant green inside the cross -->
+    <path
+        android:fillColor="#2E7D32"
+        android:pathData="M54,42 c5,5 10,8 10,14 c0,5.5 -4.5,10 -10,10 c-5.5,0 -10,-4.5 -10,-10 c0,-6 5,-9 10,-14 Z" />
+</vector>
